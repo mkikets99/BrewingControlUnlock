@@ -1,0 +1,4 @@
+name: BrewControlUnlock
+version: '1.0-SNAPSHOT'
+main: com.github.mkikets99.brewControlUnlock.BrewControlUnlock
+api-version: '1.21'

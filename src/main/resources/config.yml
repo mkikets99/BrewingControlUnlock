@@ -1,0 +1,21 @@
+potions:
+  - name: "Potion of Luck"
+    baseType: LUCK
+    effects:
+      - type: LUCK
+        duration: 3600
+        amplifier: 1
+    recipe:
+      - GLISTERING_MELON_SLICE
+      - PHANTOM_MEMBRANE
+      - BLAZE_POWDER
+  - name: "Potion of Bad Luck"
+    baseType: AWKWARD
+    effects:
+      - type: UNLUCK
+        duration: 3600
+        amplifier: 1
+    recipe:
+      - STONE
+      - SLIME_BLOCK
+      - SPIDER_EYE
